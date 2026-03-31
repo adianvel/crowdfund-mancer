@@ -1,0 +1,20 @@
+.anchor
+.DS_Store
+target
+**/*.rs.bk
+node_modules
+test-ledger
+.yarn
+
+# Temporary files and logs
+test_output.txt
+errors.txt
+build_errors.txt
+npm-debug.log
+yarn-error.log
+*.log
+
+# Environment and secrets
+.env
+*keypair.json
+*id.json
